@@ -77,23 +77,21 @@ https://app.genmymodel.com/editor/edit/_d-A8gCIBEe6XB7IKjUVJvw#
 
 ***
 
-1. Asociación entre Clase “Serie” y Clase “Plataforma”:
+1. Asociación entre Clase “Aplicación” y Clase “Plataforma”:
 
-La clase “Serie” tiene una asociación con la clase “Plataforma”. Esto significa que cada instancia de la clase "Serie" está relacionada con una instancia de la clase “Plataforma”. La asociación permite que una serie esté asociada con la plataforma en la que se encuentra disponible. Esta relación facilita la organización y la búsqueda de series según la plataforma de transmisión correspondiente.
+La clase “Aplicación” tiene una agregación con la clase “Plataforma”. Esto implica que una instancia de la clase "Aplicacion" puede tener una o varias instancias de la clase "Plataforma" asociadas a ella y una plataforma puede existir sin necesidad de que exista o este involucrada con la aplicación, al igual la aplicación puede estar creada sin estar aun vinculada a alguna plataforma, esto puede darse cuando la aplicación este en lanzamiento, creación o revisión.
 
-2. Agregación entre Clase “Plataforma” y Clase “Plan”:
+La agregación implica que los objetos asociados pueden existir de forma independiente. Esto significa que las instancias de la clase "Plataforma" pueden existir por sí mismas y podrían ser utilizadas por varias instancias de la clase "Aplicacion" al mismo tiempo. Además, si se elimina una instancia de la clase "Aplicacion", las instancias de la clase "Plataforma" asociadas aún podrían existir.
 
-La clase “Plataforma” tiene una agregación con la clase “Plan”. Esto significa que la clase “Plataforma” está compuesta por instancias de la clase “Plan”. La agregación indica que una plataforma puede tener uno o más planes asociados. Esta relación permite que una plataforma ofrezca diferentes planes de suscripción con características y precios específicos.
+2. Asociación entre Clase “Plataforma” y Clase “Canal”:
 
-3. Asociación entre Clase “Serie” y Clase “Director/Actor” (herencia con Clase “Persona”):
+La clase “Plataforma” tiene una agregación con la clase “Canal”. Esto implica que una instancia de la clase "Plataforma" puede tener una o varias instancias de la clase "Canal" asociadas a ella y una plataforma puede existir sin necesidad de que exista o este involucrada con el canal.
 
-La clase “Serie” tiene una asociación con las clases “Director” y “Actor”. Además, tanto la clase “Director” como la clase “Actor” tienen una herencia con la clase “Persona”. Esto significa que cada instancia de la clase “Serie” está relacionada con instancias de las clases “Director” y “Actor”, las cuales a su vez son subclases de la clase “Persona”.
+La agregación implica que los objetos asociados pueden existir de forma independiente. Esto significa que las instancias de la clase "Canal" pueden existir por sí mismas y podrían ser utilizadas por varias instancias de la clase "Plataforma" al mismo tiempo. Además, si se elimina una instancia de la clase "Plataforma", las instancias de la clase "Canal" asociadas aún podrían existir.
 
-Esta asociación permite que una serie esté asociada con uno o más directores y actores que participan en ella. Al heredar de la clase “Persona”, los directores y actores comparten atributos y comportamientos comunes a las personas en general, como nombre, edad, nacionalidad, etc.
+3. Composición entre Clase “Canal” y Clase “Streamer”:
 
-4. Composición entre Clase “Serie” y Clase “Episodio”:
-
-La clase “Serie” tiene una composición con la clase “Episodio”. Esto significa que una serie está compuesta por instancias de la clase “Episodio”. La composición indica que un episodio solo existe en el contexto de una serie. Si se elimina una serie, todos sus episodios asociados también se eliminan. Esta relación permite organizar los episodios de una serie en una estructura jerárquica y facilita la gestión y reproducción de los episodios relacionados.
+La clase “Canal” tiene una composición con la clase “Streamer”. Esto significa que los canales estan compuestos por instancias de la clase “Streamer”. La composición indica que uno o varios canales solo existen en el contexto de un Streamer. Si se elimina un Streamer, todos sus canales asociados también se eliminan. 
 
 5. Asociación entre Clase “Serie” y Clase “Categoría”:
 
